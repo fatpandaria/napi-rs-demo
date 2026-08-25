@@ -1,3 +1,5 @@
+
+
 # `@napi-rs/package-template`
 
 ![https://github.com/napi-rs/package-template/actions](https://github.com/napi-rs/package-template/workflows/CI/badge.svg)
@@ -81,10 +83,9 @@ And you will see:
 $ ava --verbose
 
   ✔ sync function from native code
-  ✔ sleep function from native code (201ms)
   ─
 
-  2 tests passed
+  1 test passed
 ✨  Done in 1.12s.
 ```
 
